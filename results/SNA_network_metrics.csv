@@ -1,8 +1,15 @@
 Metric,Value
-Average Degree,15.331724137931035
-Density,0.0004066878203117068
+Average Degree,15.331724137931037
+Density,0.0004066878203117
 Average Shortest Path Length,3.2464090056353823
 Diameter,11.0
 Average Clustering Coefficient,0.1675370448010758
-Transitivity,0.012357188884259466
-Modularity,0.44877153432215305
+Transitivity,0.0123571888842594
+Modularity,0.448771534322153
+Scale-free alpha,2.544116268879213
+Scale-free xmin,55.0
+Scale-free R,0.012700829345162923
+Scale-free p-value,0.7826255756370405
+Scale-free,False
+Small-world Sigma,520.348502694808
+Small-world,True
