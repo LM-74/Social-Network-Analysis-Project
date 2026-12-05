@@ -1,0 +1,4 @@
+Model,Before SNA | Accuracy,Before SNA | Precision,Before SNA | Recall,Before SNA | F1,Before SNA | ROC-AUC,After SNA | Accuracy,After SNA | Precision,After SNA | Recall,After SNA | F1,After SNA | ROC-AUC,Improvement (After - Before) | Accuracy,Improvement (After - Before) | Precision,Improvement (After - Before) | Recall,Improvement (After - Before) | F1,Improvement (After - Before) | ROC-AUC
+Majority baseline,0.7416,0.0,0.0,0.0,0.5,0.7416,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0
+Logistic Regression,0.8218,0.6298,0.7521,0.6855,0.8831,0.8251,0.6354,0.7577,0.6912,0.8878,0.0033,0.0055,0.0056,0.0056,0.0047
+Random Forest,0.8508,0.7262,0.6781,0.7014,0.8853,0.8533,0.7298,0.6863,0.7074,0.8902,0.0025,0.0036,0.0082,0.0061,0.0049
