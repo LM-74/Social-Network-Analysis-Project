@@ -25,7 +25,8 @@ Dataset reference: B. Rozemberczki, C. Allen, R. Sarkar, _Multi-scale Attributed
 
 ```
 Social-Network-Analysis-Project/
-├── 01_SNA.ipynb        # Part A and Part B (main notebook)
+├── 01_SNA.ipynb        # part A 
+├── 02_ML.ipynb         # part B
 ├── raw/                # original dataset files
 │   ├── musae_git_edges.csv
 │   ├── musae_git_target.csv
@@ -33,6 +34,7 @@ Social-Network-Analysis-Project/
 ├── processed/          # features created by the notebook
 │   └── SNA_features_target.csv
 ├── results/            # saved tables and plots
+├── Project Report musae_github.docx         # report
 └── README.md
 ```
 
@@ -96,7 +98,7 @@ Plots (ROC curves, confusion matrices, feature importance) are saved in `results
    ```
    pip install pandas numpy scipy networkx scikit-learn matplotlib powerlaw python-igraph jupyter
    ```
-3. Open `01_SNA.ipynb` from the **repository root** and run the cells from top to bottom. The paths (`raw/`, `processed/`, `results/`) are relative to the root.
+3. Open `01_SNA.ipynb` and `02_SNA.ipynb` from the **repository root** and run the cells from top to bottom. The paths (`raw/`, `processed/`, `results/`) are relative to the root.
 
 **Notes**
 
