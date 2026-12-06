@@ -1,0 +1,8 @@
+Feature group,Column(s),Used in,Description
+Profile attributes,attr_0 ... attr_4004,Before + After,"Multi-hot (sparse): location, starred repos, employer, e-mail"
+Degree,degree,After,"Number of mutual-follow connections (log, standardised)"
+Betweenness centrality,betweenness_centrality,After,"How often a node lies on shortest paths (log, standardised)"
+Closeness centrality,closeness_centrality,After,Inverse average distance to all nodes (standardised)
+PageRank,page_rank,After,"Importance based on the importance of neighbours (log, standardised)"
+Clustering coefficient,clustering_coefficient,After,Share of a node's neighbours that are connected to each other
+Community ID,community_0 ... community_36,After,"Louvain community, one-hot encoded"
