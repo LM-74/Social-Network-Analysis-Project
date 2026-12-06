@@ -1,4 +1,6 @@
 Metric,Value
+Connected,True
+Number of Components,1
 Average Degree,15.331724137931037
 Density,0.0004066878203117
 Average Shortest Path Length,3.2464090056353823
