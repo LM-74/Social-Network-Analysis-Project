@@ -107,18 +107,11 @@ Plots (ROC curves, confusion matrices, feature importance) are saved in `results
 
 ## Team
 
-| Member                          | ID       |
-| ------------------------------- | -------- |
-| Loay Mohamed Khaled             | 23012117 |
-| Abdelmalek Mamdouh Mohamed      | 23011357 |
-| Ahmed Helmy Mohamed             | 23012028 |
-| Mohamed Mohamed Gaber Hassanein | 23011488 |
-| Abdelhamid Ahmed Abdelhamid     | 23011308 |
-| Aly Ahmed Aly Mobarak           | 23012067 |
-| Omar Khaled Mohamed             | 23011374 |
-| Omar Amir Abdelrahman           | 23011373 |
-| Zeyad Mohamed Arafa             | 23011275 |
-| Abdelrahman Mohamed Saad        | 23011327 |
+| Member | Contribution/Task | GitHub |
+| --- | --- | --- |
+| Loay Mohamed | SNA | [LM-74](https://github.com/LM-74) |
+| Abdelmalek Mamdouh | ML | [Malek-bit](https://github.com/Malek-bit) |
+| Ahmed Helmy | ML | [Ahmedhelmy70](https://github.com/Ahmedhelmy70) |
 
 ## License and data
 
